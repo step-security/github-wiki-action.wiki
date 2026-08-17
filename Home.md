@@ -5,6 +5,6 @@ wiki. 🥳
 Check [this other page out](./another-page)!
 [This section](./another-page#some＿impꗝrtant＿stuff-) is also pretty important
 
-Links to files in the repository, like [`cli.ts`](https://github.com/step-security/github-wiki-action/blob/b06450a859db79766f7fb0ce2b4d224990552ef2/cli.ts) or
-[the tests](https://github.com/step-security/github-wiki-action/blob/b06450a859db79766f7fb0ce2b4d224990552ef2/tests/cli.test.ts), turn into blob view URLs so they keep working
+Links to files in the repository, like [`cli.ts`](https://github.com/step-security/github-wiki-action/blob/bf95a7c29c274de0d5c3f945037f187566935188/cli.ts) or
+[the tests](https://github.com/step-security/github-wiki-action/blob/bf95a7c29c274de0d5c3f945037f187566935188/tests/cli.test.ts), turn into blob view URLs so they keep working
 from the wiki.
